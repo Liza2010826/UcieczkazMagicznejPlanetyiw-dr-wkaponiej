@@ -1,0 +1,4 @@
+Gra polega na ucieczce głównego bohatera z magicznej planety.Ma on określoną ilość żyć , maksymalną ilość kroków i początkową pozycje wybraną przez użytkownika . Także gracz wybiera rozmiary planety . Na zakończenie gry bohater ma kilka sposobów: 
+1.Gra przegrana - zakończyli się życia ,które można stracić przy trafieniu na magiczny barier lub uzyskać przy znalezieniu potajnego źródła życia ,lub zakończenie się ilości kroków.
+2.Gra wygrana- bohater znałaza portal ,który bezpiecznie wyprowadza go z tej planety.
+Barier jest 3 ,źródło jest jedyne, a portal jest 1 ,więc tylko bardzo mądry i sprytny bohater da radę wyjść zwycięzcą z tej gry.
